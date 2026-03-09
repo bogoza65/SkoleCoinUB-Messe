@@ -1,0 +1,16 @@
+project_id = "sidvqxkcnrksirjprivw"
+
+[functions.admin-create-user]
+verify_jwt = false
+
+[functions.admin-update-password]
+verify_jwt = false
+
+[functions.admin-delete-user]
+verify_jwt = false
+
+[functions.setup-test-data]
+verify_jwt = false
+
+[functions.frida-chat]
+verify_jwt = false
